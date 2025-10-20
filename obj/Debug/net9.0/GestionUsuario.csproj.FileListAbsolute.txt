@@ -1,0 +1,28 @@
+C:/UNPHU/GestionUsuario/bin/Debug/net9.0/GestionUsuario.exe
+C:/UNPHU/GestionUsuario/bin/Debug/net9.0/GestionUsuario.deps.json
+C:/UNPHU/GestionUsuario/bin/Debug/net9.0/GestionUsuario.runtimeconfig.json
+C:/UNPHU/GestionUsuario/bin/Debug/net9.0/GestionUsuario.dll
+C:/UNPHU/GestionUsuario/bin/Debug/net9.0/GestionUsuario.pdb
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/GestionUsuario.GeneratedMSBuildEditorConfig.editorconfig
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/GestionUsuario.AssemblyInfoInputs.cache
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/GestionUsuario.AssemblyInfo.cs
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/GestionUsuario.csproj.CoreCompileInputs.cache
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/GestionUsuario.dll
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/refint/GestionUsuario.dll
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/GestionUsuario.pdb
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/GestionUsuario.genruntimeconfig.cache
+C:/UNPHU/GestionUsuario/obj/Debug/net9.0/ref/GestionUsuario.dll
+/Users/AJ/Downloads/GestionUsuario 6/bin/Debug/net9.0/GestionUsuario
+/Users/AJ/Downloads/GestionUsuario 6/bin/Debug/net9.0/GestionUsuario.deps.json
+/Users/AJ/Downloads/GestionUsuario 6/bin/Debug/net9.0/GestionUsuario.runtimeconfig.json
+/Users/AJ/Downloads/GestionUsuario 6/bin/Debug/net9.0/GestionUsuario.dll
+/Users/AJ/Downloads/GestionUsuario 6/bin/Debug/net9.0/GestionUsuario.pdb
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/GestionUsuario.GeneratedMSBuildEditorConfig.editorconfig
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/GestionUsuario.AssemblyInfoInputs.cache
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/GestionUsuario.AssemblyInfo.cs
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/GestionUsuario.csproj.CoreCompileInputs.cache
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/GestionUsuario.dll
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/refint/GestionUsuario.dll
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/GestionUsuario.pdb
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/GestionUsuario.genruntimeconfig.cache
+/Users/AJ/Downloads/GestionUsuario 6/obj/Debug/net9.0/ref/GestionUsuario.dll
